@@ -552,5 +552,23 @@
       "img/vehiculos/toyota-hilux-dx-4x2-2-4-2025/foto-1795029793800-5.jpg",
       "img/vehiculos/toyota-hilux-dx-4x2-2-4-2025/foto-1795029795949-6.jpg"
     ]
+  },
+  {
+    "id": "ford-territory-titanium-2025",
+    "marca": "Ford",
+    "modelo": "TERRITORY TITANIUM",
+    "anio": 2025,
+    "km": 24,
+    "estado": "usado",
+    "transmision": "AUTOMATICA",
+    "fotos": [
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989589558-0.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989593451-1.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989595382-2.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989597780-3.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989599654-4.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989601716-5.jpg",
+      "img/vehiculos/ford-territory-titanium-2025/foto-1796989603719-6.jpg"
+    ]
   }
 ]
